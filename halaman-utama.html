@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Utama</title>
+    <link rel="stylesheet" href="halaman-utama.css">
+    <link rel="icon" type="image/jpeg" href="gambar1.jpg">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+    
+    <nav class="navbar">
+    <button id="openBtn" onclick="openSidebar()">Menu</button>
+
+    <button class="tombol-html" onclick="location.href='tag.html'">Tag HTML</button>
+    
+    <button class="tombol-contact" onclick="location.href='contact.html'">Contact</button>
+
+    <button class="tombol-login" onclick="location.href='login.html'">Login</button>
+    </nav>
+
+    <div id="sidebar">
+        <button id="closeBtn" onclick="closeSidebar()">×</button>
+        <a href="tentang.html">Tentang</a>
+        <a href="#">Proyek</a>
+    </div>
+
+    <div class="kotak1">
+        <img class="kai" src="kai.jpg" alt="kai">
+        <h2 class="judul1">Kai</h2>
+        <p class="tulisan1">Selamat datang di web saya, 
+        <br>anda akan belajar tentang HTML.</p>
+    </div>
+
+    <div class="kotak2">
+        <img class="gambar2" src="gambar2.jpg" alt="gambar2">
+        <h2 class="judul2">Github</h2>
+        <p class="tulisan2">Kalian bisa mengunjungi Github saya.</p>
+        <button class="tombol-github" onclick="location.href='https://github.com/Kai-Programmer'">Klik disini.</button>
+    </div>
+
+    <script src="halaman-utama.js"></script>
+</body>
+</html>

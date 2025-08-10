@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang saya</title>
+    <link rel="icon" type="image/jpeg" href="gambar1.jpg">
+    <style>
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+}
+        
+.navbar {
+  background-color: blue;
+  height: 40px;
+  width: 100%;
+  position: absolute;
+  top: 0%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tombol-html {
+  position: absolute;
+  right: 29%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+
+.tombol-html:hover {
+  color: white;
+  background-color: black;
+}
+
+.tombol-contact {
+  position: absolute;
+  right: 5%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+
+.tombol-contact:hover {
+  color: white;
+  background-color: black;
+}
+
+.tombol-rumah {
+  position: absolute;
+  left: 25%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+
+.tombol-rumah:hover {
+  color: white;
+  background-color: black;
+}
+
+#openBtn {
+  width: 65px;
+  font-size: 19px;
+  color: red;
+  background-color: black;
+  font-weight: bold;
+  border-radius: 9px;
+  position: absolute;
+  left: 5%;
+  top: 6px;
+  z-index: -2;
+}
+
+#openBtn:hover {
+  color: white;
+  background-color: black;
+  font-weight: bold;
+}
+
+#sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: blue;
+  overflow-x: hidden;
+  transition: 0.3s;
+  padding-top: 60px;
+  z-index: 20;
+}
+    
+#sidebar a:hover {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border-radius: 15px;
+}
+
+#sidebar a {
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  display: block;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+#closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 30px;
+  color: black;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+    
+#closeBtn:hover {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border-radius: 15px;
+}
+
+.kotak1 {
+  background-color: red;
+  width: 85%;
+  height: 120px;
+  border-radius: 25px;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -2;
+}
+
+.kai {
+  height: 70px;
+  width: 70px;
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 100px;
+}
+
+.tulisan1 {
+  color: black;
+  font-weight: bold;
+  font-size: 15px;
+  margin-top: 40px;
+  font-weight: bold;
+  width: 32ch;
+  font-family: Monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3s steps(90) infinite alternate-reverse;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@keyframes typing {
+  from {
+    width: 0ch;
+   }
+}
+
+.kotak2 {
+  background-color: red;
+  width: 85%;
+  height: 190px;
+  border-radius: 25px;
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.judul1 {
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  font-size: 30px;
+  font-weight: bold;
+  width: 18ch;
+  font-family: Monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3s steps(90) infinite alternate-reverse;
+  position: absolute;
+  top: 1%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@keyframes typing {
+  from {
+    width: 0ch;
+   }
+}
+
+.tulisan2 {
+  color: black;
+  font-size: 15px;
+  font-weight: bold;
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 13ch;
+  font-family: Monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3s steps(90) infinite alternate-reverse;
+}
+
+@keyframes typing {
+  from {
+    width: 0ch;
+   }
+}
+
+.tombol-tampilkan1 {
+  color: blue;
+  font-weight: bold;
+  text-align: center;
+  background-color: blue;
+  border-radius: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.kotak2-1 {
+  background-color: red;
+  width: 100%;
+  height: 95px;
+  border-radius: 25px;
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.isi1 {
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  top: 1%;
+  left: 15%;
+  transform: translateX(-50%);
+}
+
+.isi2 {
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  top: 25%;
+  left: 31%;
+  transform: translateX(-50%);
+}
+
+.isi3 {
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 29%;
+  transform: translateX(-50%);
+}
+
+@media (min-width: 768px) {
+  #openBtn {
+  width: 65px;
+  font-size: 19px;
+  color: red;
+  background-color: black;
+  font-weight: bold;
+  border-radius: 9px;
+  position: absolute;
+  left: 15%;
+  top: 6px;
+}
+}
+
+@media (min-width: 768px) {
+  .tombol-rumah {
+  position: absolute;
+  left: 35%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+}
+
+@media (min-width: 768px) {
+  .tombol-html {
+  position: absolute;
+  right: 37%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+}
+}
+
+@media (min-width: 768px) {
+  .tombol-contact {
+  position: absolute;
+  right: 15%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+}
+}
+
+@media (min-width: 768px) {
+  .kotak2 {
+  background-color: red;
+  width: 85%;
+  height: 190px;
+  border-radius: 25px;
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+}
+
+@media (min-width: 768px) {
+  .isi1 {
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  top: 1%;
+  left: 6%;
+  transform: translateX(-50%);
+}
+}
+
+@media (min-width: 768px) {
+  .isi2 {
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  top: 25%;
+  left: 10%;
+  transform: translateX(-50%);
+}
+}
+
+@media (min-width: 768px) {
+  .isi3 {
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 9.4%;
+  transform: translateX(-50%);
+}
+}
+  </style>
+</head>
+<body>
+  <canvas id="particleCanvas"></canvas>
+  
+  <nav class="navbar">
+    <button id="openBtn" onclick="openSidebar()">Menu</button>
+    
+    <button class="tombol-rumah" onclick="location.href='halaman-utama.html'">Home</button>
+
+    <button class="tombol-html" onclick="location.href='tag.html'">Tag HTML</button>
+    
+    <button class="tombol-contact" onclick="location.href='contact.html'">Contact</button>
+    </nav>
+
+    <div id="sidebar">
+        <button id="closeBtn" onclick="closeSidebar()">×</button>
+        <a href="#">Proyek</a>
+    </div>
+  
+    <div class="kotak1">
+        <img class="kai" src="kai.jpg" alt="kai">
+        <p class="tulisan1">Halo, selamat datang semuanya.</p>
+    </div>
+    
+    <div class="kotak2">
+      <h3 class="judul1">Tentang saya:</h3>
+      <p class="tulisan2">Klik dibawah.</p>
+      <details>
+        <summary class="tombol-tampilkan1">..............................</summary>
+          
+          <div class="kotak2-1">
+          <p class="isi1">Nama: Kai</p>
+            
+          <p class="isi2">Alamat: Jl. Sei Mencirim</p>
+          
+          <p class="isi3">Hobby: Belajar Coding</p>
+          </div>
+      </details>
+      
+    </div>
+    
+    <script>
+  function openSidebar() {
+    document.getElementById("sidebar").style.width = "135px";
+  }
+
+  function closeSidebar() {
+    document.getElementById("sidebar").style.width = "0";
+  }
+  
+  const canvas = document.getElementById("particleCanvas");
+  const ctx = canvas.getContext("2d");
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+
+class Particle {
+  constructor() {
+    this.reset();
+  }
+
+  reset() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 2 + 1;
+    this.speedX = (Math.random() - 0.5);
+    this.speedY = (Math.random() - 0.5);
+    this.alpha = 1;
+    this.color = `hsl(${Math.random() * 360}, 100%, 70%)`;
+  }
+
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    this.alpha -= 0.001;
+    if (
+      this.x < 0 || this.x > canvas.width ||
+      this.y < 0 || this.y > canvas.height ||
+      this.alpha <= 0
+    ) {
+      this.reset();
+      this.alpha = 1;
+    }
+  }
+
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = this.color.replace('hsl', 'hsla').replace(')', `, ${this.alpha})`);
+    ctx.fill();
+  }
+}
+
+function initParticles(count) {
+  particles = [];
+  for (let i = 0; i < count; i++) {
+    particles.push(new Particle());
+  }
+}
+
+function connectLines() {
+  for (let a = 0; a < particles.length; a++) {
+    for (let b = a + 1; b < particles.length; b++) {
+      const dx = particles[a].x - particles[b].x;
+      const dy = particles[a].y - particles[b].y;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < 70) {
+        ctx.beginPath();
+        ctx.strokeStyle = particles[a].color;
+        ctx.globalAlpha = 1 - dist / 70;
+        ctx.lineWidth = 1;
+        ctx.moveTo(particles[a].x, particles[a].y);
+        ctx.lineTo(particles[b].x, particles[b].y);
+        ctx.stroke();
+        ctx.globalAlpha = 1;
+      }
+    }
+  }
+}
+
+function animate() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => {
+    p.update();
+    p.draw();
+  });
+  connectLines();
+  requestAnimationFrame(animate);
+}
+
+window.addEventListener("resize", () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  initParticles(40);
+});
+
+initParticles(40);
+animate();
+    </script>
+</body>
+</html>

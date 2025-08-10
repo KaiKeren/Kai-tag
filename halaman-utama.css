@@ -1,0 +1,338 @@
+body {
+  background-color: black;
+  margin: 0;
+}
+
+.navbar {
+  background-color: red;
+  height: 40px;
+  width: 100%;
+  position: absolute;
+  top: 0%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.kotak1 {
+  background-color: blue;
+  height: 165px;
+  width: 90%;
+  border-radius: 30px;
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -10;
+}
+
+.kai {
+  height: 70px;
+  width: 70px;
+  border-radius: 100px;
+  position: absolute;
+  top: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.judul1 {
+  color: red;
+  font-size: 30px;
+  font-style: italic;
+  font-weight: bold;
+  position: absolute;
+  top: 36%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tulisan1 {
+  display: inline;
+  color: white;
+  font-size: 15px;
+  margin-top: 40px;
+  font-weight: bold;
+  width: 33ch;
+  font-family: Monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3s steps(90) infinite alternate-reverse;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  }
+
+  @keyframes typing {
+  from {
+    width: 0ch;
+   }
+  }
+
+.tombol-html {
+  position: absolute;
+  left: 25%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+
+.tombol-html:hover {
+  color: white;
+  background-color: black;
+}
+
+.tombol-contact {
+  position: absolute;
+  right: 25%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+
+.tombol-contact:hover {
+  color: white;
+  background-color: black;
+}
+
+.tombol-login {
+  position: absolute;
+  right: 5%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+
+.tombol-login:hover {
+  color: white;
+  background-color: black;
+}
+
+#openBtn {
+  width: 65px;
+  font-size: 19px;
+  color: red;
+  background-color: black;
+  font-weight: bold;
+  border-radius: 9px;
+  position: absolute;
+  left: 5%;
+  top: 6px;
+  z-index: -2;
+}
+
+#openBtn:hover {
+  color: white;
+  background-color: black;
+  font-weight: bold;
+}
+
+#sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: red;
+  overflow-x: hidden;
+  transition: 0.3s;
+  padding-top: 60px;
+  z-index: 20;
+}
+    
+#sidebar a:hover {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border-radius: 15px;
+}
+
+#sidebar a {
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  display: block;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+#closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 30px;
+  color: black;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+    
+#closeBtn:hover {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border-radius: 15px;
+}
+
+.kotak2 {
+  background-color: blue;
+  height: 175px;
+  width: 90%;
+  border-radius: 30px;
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -10;
+}
+
+.gambar2 {
+  height: 70px;
+  width: 70px;
+  border-radius: 100px;
+  position: absolute;
+  top: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.judul2 {
+  color: red;
+  font-size: 30px;
+  font-style: italic;
+  font-weight: bold;
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tulisan2 {
+  color: white;
+  font-size: 15px;
+  margin-top: 30px;
+  font-weight: bold;
+  width: 37ch;
+  font-family: Monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3s steps(90)   infinite alternate-reverse;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@keyframes typing {
+  from {
+    width: 0ch;
+   }
+}
+
+.tombol-github {
+  font-size: 15px;
+  color: red;
+  background-color: black;
+  border-radius: 7px;
+  font-weight: bold;
+  position: absolute;
+  top: 83%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -2;
+}
+
+.tombol-github:hover {
+  color: white;
+  background-color: black;
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+.kotak1 {
+  background-color: blue;
+  height: 170px;
+  width: 95%;
+  border-radius: 30px;
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  }
+}
+
+@media (min-width: 768px) {
+  .kotak2 {
+  background-color: blue;
+  height: 175px;
+  width: 95%;
+  border-radius: 30px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -10;
+}
+}
+
+@media (min-width: 768px) {
+  #openBtn {
+  width: 65px;
+  font-size: 19px;
+  color: red;
+  background-color: black;
+  font-weight: bold;
+  border-radius: 9px;
+  position: absolute;
+  left: 14%;
+  top: 6px;
+}
+}
+
+@media (min-width: 768px) {
+  .tombol-html {
+  position: absolute;
+  left: 35%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+}
+}
+
+@media (min-width: 768px) {
+  .tombol-contact {
+  position: absolute;
+  right: 37%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+}
+
+@media (min-width: 768px) {
+  .tombol-login {
+  position: absolute;
+  right: 15%;
+  top: 6px;
+  font-size: 17px;
+  color: red;
+  background-color: black;
+  border-radius: 9px;
+  z-index: -2;
+}
+}
